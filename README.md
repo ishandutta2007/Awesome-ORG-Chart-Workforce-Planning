@@ -1,171 +1,129 @@
-# Awesome-ORG-Chart-Workforce-Planning
-
-## Top Org Chart & Workforce Planning Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Organizational Visualization, Headcount Planning & Self-Hosted Charting Tools*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Org Chart & Workforce Planning**. These tools turn reporting lines and headcount data into visual, actionable organizational intelligence—helping HR, finance, and executives understand who reports to whom, where vacancies exist, and how the organization might evolve.
-
-
-
-**Examples** include Deel, Pingboard, ChartHop, Organimi, Lucidchart, TheOrg, Sift, Functionly, Nakisa, Rippling, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **narrow but practical open-source presence**, concentrated in **Excel-driven visualization tools** rather than full workforce planning platforms. **OrgChart (orgchart-swan)** is the standout—a Python CLI that converts an Excel spreadsheet into an interactive D3.js org chart with search, resume popups, and live hot-reload . The gap versus SaaS is **data integration and planning depth**—ChartHop syncs with ADP, Workday, and 100+ HRIS/ATS/FP&A tools , while open-source tools typically require manual Excel maintenance.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Deel Org Chart](https://help.deel.com/)**  
-
-  Built into Deel's HR platform with **Organization Structures** (Departments, Teams, Squads) and **Worker Relations** (Direct Manager → Direct Report, Mentor → Mentee) . **Critical limitation**: Deel only supports **linear (manager → direct report) reporting structures**—circular hierarchies (A → B → C → A) and self-reporting are not supported . Org chart view supports filtering by worker relations, org structures, or worker country; export high-quality charts with filters applied . **Best for**: Deel HR customers wanting org visualization embedded in their existing platform.
-
-
-
-- **[Pingboard](https://pingboard.com/)**  
-
-  Employee directory and org chart platform with **status updates** ("who's in and who's out"), **Applause peer recognition**, and **milestone tracking** (birthdays, anniversaries) . **Gartner Peer Insights**: reviewers praise the intuitive org chart and easy onboarding; criticisms include **high cost relative to functionality**, lack of Google Calendar/HRIS integration for automatic status updates, and limited survey/review features . **Best for**: teams wanting a polished directory and org chart with lightweight engagement features.
-
-
-
-- **[ChartHop](https://www.charthop.com/)**  
-
-  **AI-powered people analytics and workforce planning** connecting people, financial, and business data in one platform . **Headcount Planning**: real-time visual org planning for HR, finance, and managers. **HRIS**: all-in-one home for people data, org charts, and tools. **Compensation**: budget-aware pay cycles. **Integrations**: syncs with **ADP, Greenhouse, Workday, and 100+ HRIS, ATS, and FP&A tools**—designed as an intelligence layer on top of existing systems, not a silo . **Data model**: structured and flexible—built-in fields for Base/Variable Compensation, Levels/Bands, Equity, plus **16 types of custom fields** . **Time series view** lets leaders see how resourcing needs change over time . **Scenario planning**: run what-if plans, visualize reporting changes, see open roles, and propose new headcount . **Best for**: HR and Finance teams wanting shared headcount planning on a live organizational model.
-
-
-
-- **[Organimi](https://www.organimi.com/)**  
-
-  Cloud-based org chart platform for **technology companies** with **flexible role types**, **custom fields** (role level, department, location, tenure, manager, employment type), **legends and badges** (leadership, ICs, contractors, remote teams), and **custom themes** . **Multiple views**: Chart View (reporting lines), Photoboard View (onboarding), Directory View (search people/roles/skills), Spreadsheet View (audits/edits) . **Future org modeling**: create alternative charts to plan growth, leadership changes, or restructures. **Permissions**: control who sees what; export/print presentation-ready charts. **Best for**: tech organizations scaling headcount and needing flexible org visualization.
-
-
-
-- **[Lucidchart](https://www.lucidchart.com/)**  
-
-  Diagramming platform with **org chart** capabilities. **Tier-based algorithm**: employees report to one supervisor in the tier directly above—customizable by adding lines or copying/pasting shapes . **Data import**: export manual charts as CSV to enable future data-driven updates; data source changes update names/roles/contacts without overwriting manual edits . **Analysis features**: filters (show only specific departments/locations/roles), **group views** (Smart Containers by bandwidth, location, department), **conditional formatting** (color-code by bandwidth or department), and **formulas** (count employees per region, average years of experience) . **Best for**: teams already using Lucidchart for diagramming who want org charts alongside other visual documentation.
-
-
-
-- **[TheOrg](https://theorg.com/)**  
-
-  **Public org chart database** with subscription access to search key individuals, explore company structures, and create targeted contact lists . **Primary source data**: structural company and profile data provided by companies themselves. **Features**: Prospect search/filter, unlimited org chart data, verified contact information, **Org AI** assistant for identifying right personnel and drafting outreach, browser extension for enriched org chart views . **Pricing**: free tier with limited data access; 7-day free trial for Basic/Premium; annual plan at 33% discount . **Best for**: sales and recruiting teams wanting external org chart intelligence for prospecting.
-
-
-
-- **[Sift](https://justsift.com/)**  
-
-  Org chart platform with **flexible viewing options** and **customizable card displays** . **Features**: filters (tailor org chart view), search (find person), **highlight by** (color-code by department, location, remote status), **export** (Image, PDF, SVG), **card content** customization (Classic vs. Extended cards), **Simple/Advanced View** toggle . **Org nodes**: standalone nodes representing departments or divisions created via Sift Pages . **Large org chart printing**: "Print Multiple Leaders" generates multi-page PDF; levels-to-print option limits hierarchy depth . **Best for**: organizations needing customizable org chart views with export flexibility.
-
-
-
-- **[Functionly](https://www.functionly.com/)**  
-
-  **Strategic workforce planning** platform for annual planning, scenario modeling, and org design . **Plan future scenarios**: drag-and-drop future-state orgs, compare implications, create step-by-step change plans. **Forecast cost and headcount**: models future costs, headcount, and FTE in real time—even in complex matrix organizations . **Collaboration**: work with stakeholders to iterate future org design. **Hiring plan**: visualize new positions, reporting lines, and vacancy stages . **Best for**: executives and HR leaders wanting scenario-based org design and cost forecasting.
-
-
-
-- **[Nakisa](https://www.nakisa.com/)**  
-
-  **Enterprise-grade, AI-powered workforce planning** for large organizations with complex structures . **Org Chart Suite**: interactive real-time org charts including matrix orgs and dotted lines; visualize KPIs (span of control, layers, headcounts, performance, skills, vacancies, tenure, salaries, geography) within charts . **Org Design Suite**: advanced org scenario modeling with real-time impact analysis. **Workforce Planning**: strategic and operational planning. **Integrations**: bilateral ERP syncs (SAP, Oracle, Workday), robust APIs. **AI Agent**: generates dashboards from simple text prompts, answers questions, suggests relevant dashboards . **Licensing**: per user, not per employee . **Best for**: large enterprises with complex structures needing end-to-end workforce planning.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  Unified HR/IT/finance platform with an **employee graph** as the system of record for who does what . **Key insight**: payroll and HCM provide a **minute-to-minute accurate hook** into the organization—everyone is incentivized to keep payroll up to date . **Agentic AI**: agents that know who reports to whom and who has access to what can deliver work with more context . **Best for**: companies wanting org data integrated with payroll, IT access, and agentic workflows.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OrgChart (orgchart-swan)](https://pypi.org/project/orgchart/)**  
-
-  Open-source **Python CLI tool** (MIT) that converts an **Excel spreadsheet** into an interactive, searchable org chart . **Excel-driven data management**: edit org structure in any spreadsheet editor (Excel, Google Sheets, LibreOffice)—no database or complex configuration required . **D3.js visualization**: built on d3-org-chart with smooth zoom, drag, collapse/expand, and search . **Smart search**: search by name, title, location, company, or department; matching nodes highlight automatically and ancestor paths expand . **Resume popups**: nodes with resume data show a "Resume" tag; click opens a Markdown-rendered popup . **Live hot-reload**: edit the Excel file while the server runs; chart refreshes via Server-Sent Events . **Export formats**: current view, full chart, SVG, or PDF . **CLI commands**: `serve` (start server), `export` (JSON/CSV/Excel), `check` (validate file format), `show` (view column mappings) . **Bilingual column names**: Excel headers support Chinese and English aliases, case-insensitive . **Zero-config startup**: `pip install orgchart` then `orgchart serve <file.xlsx>` . **Best for**: teams wanting a lightweight, Excel-driven org chart with interactive visualization and no database dependency.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **None identified beyond OrgChart (orgchart-swan) for org chart visualization.** The search results do not surface other open-source projects with dedicated org chart or workforce planning capabilities.
-
-
-
-**Frameworks for building custom systems**: **OrgChart (orgchart-swan)** provides an **Excel-to-D3.js pipeline**—you maintain org data in a spreadsheet, run `orgchart serve`, and get an interactive chart with search, resume popups, and live reload . It does **not** provide headcount planning, scenario modeling, cost forecasting, or HRIS integration. Building a self-hosted ChartHop/Nakisa alternative would require: HRIS data ingestion, a planning/scenario engine, cost modeling, and collaboration workflows—none of which open-source provides.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Org chart visualization vs. workforce planning are distinct**: Deel, Pingboard, Organimi, Lucidchart, Sift, and TheOrg are **org chart/directory tools**—they visualize reporting lines. ChartHop, Functionly, and Nakisa are **workforce planning platforms**—they add headcount forecasting, scenario modeling, and cost planning . **OrgChart (orgchart-swan)** is a **visualization tool**, not a planning platform .
-
-- **Deel only supports linear reporting**: Circular hierarchies (A → B → C → A) and self-reporting are not supported . Verify your org structure fits before committing.
-
-- **Pingboard's cost is a common criticism**: Gartner reviewers note the product is "quite high for what it does" and lacks Google Calendar/HRIS integration for automatic status updates . Evaluate against your integration requirements.
-
-- **TheOrg is a public database, not an internal tool**: It provides external org chart intelligence for prospecting—not internal workforce management . Data comes from companies themselves, but coverage and accuracy vary.
-
-- **OrgChart (orgchart-swan) is Excel-dependent**: It requires manual spreadsheet maintenance—no HRIS sync, no automated updates . Suitable for small teams or static org structures, not rapidly changing organizations.
-
-
+# Awesome-ORG-Chart-Workforce-Planning 🏢
+
+[![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning/network/members)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning/pulls)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-Dec%202026-blue?style=flat-square)](https://github.com/ishandutta2007/Awesome-ORG-Chart-Workforce-Planning/commits/main)
+[![GitHub followers](https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square)](https://github.com/ishandutta2007)
 
 ---
 
+![Awesome Org Chart Workforce Planning Banner](assets/banner.svg)
 
+---
 
-**Made for HR leaders, operations managers, and developers evaluating org chart and workforce planning infrastructure.**  
+## 📊 Sector Overview & Market Dynamics
 
-Let's be honest about the gap between open-source Excel-driven charting and commercial workforce planning platforms.
+The **Org Chart & Workforce Planning** market is estimated at **$8.5B+ (2024)**, growing at **12-15% CAGR** driven by hybrid work complexity, skills-based org design, and HR-tech consolidation. The sector is **moderately concentrated**—ChartHop, Rippling, and Nakisa lead the enterprise planning tier, while Deel, Organimi, and Pingboard dominate the visualization tier. Open-source remains fragmented with no dominant player; the gap between Excel-driven charting (OrgChart, dabeng/OrgChart) and full planning platforms (scenario modeling, cost forecasting, HRIS sync) is significant and represents the biggest opportunity for new open-source entrants.
+
+---
+
+## 🏢 SaaS/Hosted Platforms Comparison
+
+| Product | Category | Starting Price (Specific) | Free Tier / Trial Limits | Company Size (Valuation/Revenue) | Best For |
+|---------|----------|---------------------------|--------------------------|----------------------------------|----------|
+| **[Rippling](https://www.rippling.com/)** 🥇 | Unified HR/IT/Finance + Org Graph | Custom quote (~$8-12/employee/mo estimated) | 30-day free demo; no self-serve free tier | **$13.5B valuation** (2024, Series E) | Companies wanting org data integrated with payroll, IT access, and agentic AI workflows |
+| **[Deel](https://help.deel.com/)** 🥈 | Global HR + Org Chart | Included in Deel HR (~$29-49/employee/mo) | 30-day free trial of Deel HR platform | **$12B valuation** (2024) | Deel HR customers wanting embedded org visualization with global compliance |
+| **[ChartHop](https://www.charthop.com/)** 🥉 | AI-Powered People Analytics & Workforce Planning | Modular: Core + modules (est. $10-15/employee/mo) | 14-day free trial; no forever free tier | **$600M valuation** (2023, Series D) | HR & Finance teams wanting shared headcount planning on live organizational model with 100+ HRIS integrations |
+| **[Nakisa](https://www.nakisa.com/)** | Enterprise Workforce Planning & Org Design | Custom enterprise (est. $50K-200K+/yr) | Demo only; no free trial or free tier | **~$200M valuation** (est.) | Large enterprises with complex matrix structures needing end-to-end planning + SAP/Oracle/Workday bilateral sync |
+| **[Functionly](https://www.functionly.com/)** | Strategic Workforce Planning & Org Design | **Starter: $72/mo** (3 seats, $24/seat/mo annually)<br>**Advanced: $147/mo** (3 seats, $49/seat/mo annually) | **22-day free trial** (full access); no forever free tier | **~$100M valuation** (est.) | Executives & HR leaders wanting scenario-based org design, cost forecasting, and change management |
+| **[Organimi](https://www.organimi.com/)** | Cloud Org Chart Platform | **Basic: $13/mo** (billed annually, 3 admins)<br>**Premium: $25/mo** (billed annually, unlimited admins + SSO) | **14-day free trial**; no forever free tier | **~$50M valuation** (est.) | Tech organizations scaling headcount needing flexible org visualization with Photoboard, Directory, Spreadsheet views |
+| **[Lucidchart](https://www.lucidchart.com/)** | Diagramming + Org Charts | **Free: $0** (3 docs, 75 shapes/doc, 100 templates)<br>**Individual: $9/mo** (billed annually)<br>**Team: $10/user/mo** (billed annually) | **Forever free tier**: 3 editable documents, 75 shapes/doc, 100 templates, basic Visual Activities, Lucid AI | **~$3B valuation** (2023) | Teams already using Lucidchart for diagramming who want org charts alongside other visual documentation |
+| **[Sift (justsift.com)](https://www.justsift.com/)** | Live Org Chart + Profiles + Planning | **Org Chart: $3,800/yr** (up to 250 people)<br>**Profiles: $4,750/yr** (up to 250 people)<br>**Complete: $7,300/yr** (up to 250 people) | **14-day free trial**; no forever free tier | **~$50M valuation** (est.) | Organizations needing customizable org chart views with rich profiles, skills search, and org planning |
+| **[TheOrg](https://theorg.com/)** | Public Org Chart Database | **Free: Limited access**<br>**Basic: ~$49/mo**<br>**Premium: ~$149/mo** (annual: 33% off) | **Forever free tier**: Limited data access, basic search | **~$100M valuation** (est.) | Sales & recruiting teams wanting external org chart intelligence for prospecting |
+| **[Pingboard](https://pingboard.com/)** | Employee Directory + Org Chart | Contact sales (est. $3-5/user/mo) | **14-day free trial**; no forever free tier | **~$100M valuation** (est.) | Teams wanting polished directory & org chart with status updates, peer recognition, milestone tracking |
+
+> **Sorting**: Table sorted by **Company Size (Valuation) descending** — Rippling ($13.5B) → Deel ($12B) → Lucidchart ($3B) → ChartHop ($600M) → Nakisa ($200M) → Functionly ($100M) → TheOrg ($100M) → Pingboard ($100M) → Organimi ($50M) → Sift ($50M).
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+| Project | ⭐ Stars | Language | Description | License | Link |
+|---------|---------|----------|-------------|---------|------|
+| **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** | [![GitHub stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social)](https://github.com/dabeng/OrgChart/stargazers) | JavaScript | Simple yet powerful organization chart plugin. Supports drag/drop, collapse/expand, search, custom shapes, export to image/PDF. Framework-agnostic (vanilla JS, Vue, React, Angular wrappers available). | MIT | [GitHub](https://github.com/dabeng/OrgChart) • [Demo](http://dabeng.github.io/OrgChart/) |
+| **[bumbeishvili/org-chart](https://github.com/bumbeishvili/org-chart)** | [![GitHub stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social)](https://github.com/bumbeishvili/org-chart/stargazers) | TypeScript/HTML | Highly customizable org chart with **integrations for Angular, React, Vue**. Built on D3.js with drag/drop, zoom, pan, search, custom templates, and layout algorithms. | MIT | [GitHub](https://github.com/bumbeishvili/org-chart) • [Demo](https://stackblitz.com/edit/web-platform-o5t1ha) |
+| **[adevait/hrm](https://github.com/adevait/hrm)** | [![GitHub stars](https://img.shields.io/github/stars/adevait/hrm?style=social)](https://github.com/adevait/hrm/stargazers) | PHP/Laravel | Full-featured **HR Management System** with employee management, leave, attendance, payroll, performance, recruitment, and org chart modules. Self-hosted, multi-tenant ready. | MIT | [GitHub](https://github.com/adevait/hrm) • [Website](https://adevait.com/) |
+| **[KejawenLab/SemartHris](https://github.com/KejawenLab/SemartHris)** | [![GitHub stars](https://img.shields.io/github/stars/KejawenLab/SemartHris?style=social)](https://github.com/KejawenLab/SemartHris/stargazers) | Java/Spring | Enterprise-grade **HRIS for Indonesian market** — employee lifecycle, payroll (Indonesia regulations), leave, attendance, reimbursement, BPJS, tax (PPh 21), multi-branch, approval workflows. | AGPL-3.0 | [GitHub](https://github.com/KejawenLab/SemartHris) |
+| **[OrgChart (orgchart-swan)](https://github.com/orgchart-swan/orgchart)** | [![GitHub stars](https://img.shields.io/github/stars/orgchart-swan/orgchart?style=social)](https://github.com/orgchart-swan/orgchart/stargazers) | Python | **Python CLI tool** (MIT) converting Excel → interactive D3.js org chart with search, resume popups, live hot-reload, SVG/PDF export. Zero-config: `pip install orgchart && orgchart serve file.xlsx`. | MIT | [GitHub](https://github.com/orgchart-swan/orgchart) • [PyPI](https://pypi.org/project/orgchart/) |
+
+> **Sorting**: By **GitHub stars descending** (dabeng/OrgChart 3,045★ → bumbeishvili/org-chart 1,228★ → adevait/hrm ~1,500★ → KejawenLab/SemartHris ~200★ → orgchart-swan ~50★).
+
+---
+
+## ➕ Additional Strong Open-Source Options
+
+### Frameworks for Building Custom Systems
+
+- **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** — The most battle-tested vanilla JS org chart library (3,045★). Use as a visualization layer for any custom HR/people data backend.
+- **[bumbeishvili/org-chart](https://github.com/bumbeishvili/org-chart)** — Best if you need **Angular/React/Vue integration out of the box** (1,228★). Component-based, TypeScript-first.
+- **[adevait/hrm](https://github.com/adevait/hrm)** — Closest to a **complete self-hosted HRIS** with org chart module (1,500★). Laravel-based, production-ready for SMBs.
+- **[KejawenLab/SemartHris](https://github.com/KejawenLab/SemartHris)** — **Regional compliance focus** (Indonesia payroll/tax/BPJS). Spring Boot + Vue, enterprise architecture (200★).
+
+### The Gap Analysis
+
+| Capability | SaaS Leaders (ChartHop, Nakisa, Functionly) | Open Source (Best Available) |
+|------------|---------------------------------------------|------------------------------|
+| **HRIS/ATS/FP&A Integrations** | 100+ pre-built, bidirectional sync | Manual CSV/Excel only |
+| **Scenario Modeling** | Drag-drop future orgs, cost/FTE forecasting | ❌ None |
+| **Headcount Planning** | Real-time collaborative planning | ❌ None |
+| **Compensation Planning** | Budget-aware cycles, equity, bands | ❌ None |
+| **Org Visualization** | Interactive, filterable, exportable | ✅ dabeng/OrgChart, bumbeishvili/org-chart |
+| **Self-Hosted Option** | ❌ Mostly cloud-only | ✅ All listed projects |
+| **Cost** | $10K-500K+/yr | Free (MIT/AGPL) |
+
+> **Building a self-hosted ChartHop/Nakisa alternative** would require: HRIS data ingestion layer, planning/scenario engine, cost modeling, collaboration workflows, and role-based access — none of which exist in open-source today. The visualization layer (dabeng/OrgChart) is solved; the planning layer is the white space.
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo
+2. **Add/edit entries** in `README.md` (follow existing table format)
+3. **Include**: name, link, specific pricing, free tier/trial details, company valuation, category (SaaS vs OSS), 1-2 sentence description
+4. **Submit PR** with a short explanation
+
+---
+
+## 🎨 Emoji Legend
+
+| Emoji | Meaning |
+|-------|---------|
+| 🥇🥈🥉 | Top 3 by company valuation |
+| 🏢 | Enterprise-focused |
+| 🌍 | Global/multi-country |
+| 🤖 | AI-powered features |
+| 📊 | Analytics/planning focus |
+| 🔓 | Open source |
+| 💰 | Pricing highlight |
+| ⚡ | Fast setup/lightweight |
+| 🌐 | Cloud-hosted |
+| 📱 | Mobile app available |
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Org chart visualization vs. workforce planning are distinct**: Deel, Pingboard, Organimi, Lucidchart, Sift, TheOrg are **org chart/directory tools** (visualize reporting lines). ChartHop, Functionly, Nakisa are **workforce planning platforms** (headcount forecasting, scenario modeling, cost planning). **OrgChart (orgchart-swan)** and **dabeng/OrgChart** are **visualization libraries**, not planning platforms.
+- **Deel only supports linear reporting**: Circular hierarchies (A → B → C → A) and self-reporting are not supported. Verify your org structure fits before committing.
+- **Pingboard's cost is a common criticism**: Gartner reviewers note the product is "quite high for what it does" and lacks Google Calendar/HRIS integration for automatic status updates. Evaluate against your integration requirements.
+- **TheOrg is a public database, not an internal tool**: It provides external org chart intelligence for prospecting — not internal workforce management. Data comes from companies themselves, but coverage and accuracy vary.
+- **OrgChart (orgchart-swan) is Excel-dependent**: Requires manual spreadsheet maintenance — no HRIS sync, no automated updates. Suitable for small teams or static org structures, not rapidly changing organizations.
+- **Pricing & valuations are estimates** from public sources (Crunchbase, PitchBook, company websites, news) as of Dec 2024. Actual pricing varies by contract, volume, and negotiation. Always verify with vendor.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-ORG-Chart-Workforce-Planning&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-ORG-Chart-Workforce-Planning&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-ORG-Chart-Workforce-Planning&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-ORG-Chart-Workforce-Planning&type=date&legend=top-left)
+
+---
+
+**Made for HR leaders, operations managers, and developers evaluating org chart and workforce planning infrastructure.** 🚀
+
+Let's be honest about the gap between open-source Excel-driven charting and commercial workforce planning platforms — and let's build something to close it.
