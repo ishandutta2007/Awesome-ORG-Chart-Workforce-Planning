@@ -124,6 +124,19 @@ The **Org Chart & Workforce Planning** market is estimated at **$8.5B+ (2024)**,
 
 ---
 
+## 🙏 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with colleagues and peers
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this project maintained and growing. Thank you! 💙
+
+---
+
 **Made for HR leaders, operations managers, and developers evaluating org chart and workforce planning infrastructure.** 🚀
 
 Let's be honest about the gap between open-source Excel-driven charting and commercial workforce planning platforms — and let's build something to close it.
